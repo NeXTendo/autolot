@@ -10,6 +10,7 @@ import { MobileFooter } from "@/components/mobile-footer";
 import { Toaster } from "@/components/ui/toaster";
 import { CurrencyProvider } from "@/lib/currency/currency-context";
 import type { UserRole } from "@/lib/types/roles";
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" });
@@ -55,6 +56,7 @@ export default async function RootLayout({
           <MobileFooter />
           <Toaster />
         </CurrencyProvider>
+        <Analytics />
       </body>
     </html>
   );
